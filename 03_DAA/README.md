@@ -1,15 +1,11 @@
-## Course Details
+# Design and Analysis of Algorithms
 
-- Course Number: CS-GY - 6033
-- Course Name: Design & Analysis of ALgorithms
-- Professor: Chiang
-- Semester: Fall 2024
+<p align="center">
+  <img src="docs/img/cover.jpg" alt="Design and Analysis of Algorithms cover" width="560">
+</p>
 
-## Grades
-
-
-- **MY final grade for the course: A-**
-
-- **MY Grades for all labs:**
-
-![Grades for assgns: 1xB - 6xA](Grades.png)
+- **lecs/**: lecture slides 1-13.
+- **lecs/material/**: handouts on binary search trees, AVL trees, 2-4 trees, the master theorem, closest pair, and undecidability / NP-completeness.
+- **clrs/**: textbook reading packs matched to the lectures.
+- **hw/**: homeworks 1-7, each with the problem set and the worked solution.
+- **Grades.png**: lab grades.
