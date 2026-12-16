@@ -1,7 +1,7 @@
 # Software Engineering
 
-Work from the NYU Software Engineering course, kept with its full commit history.
+Fall 2025
 
-| # | Folder | First commit | What it is |
-|---|---|---|---|
-| 01 | [01_Assignment_1](01_Assignment_1/) | Sep 2025 | A Django polls application (the Django tutorial project) deployed to AWS Elastic Beanstalk. |
+| # | Folder |
+|---|---|
+| 01 | [Assignment 1](01_Assignment_1/) |
