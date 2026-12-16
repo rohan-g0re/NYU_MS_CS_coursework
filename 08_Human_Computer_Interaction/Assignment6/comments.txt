@@ -1,0 +1,12 @@
+Interactions Implemented: 
+
+1. on hover color change --> dashbaord tiles
+2. on hover zoom-in --> dashboard chart
+3. horizontal swipe --> stock cards in header
+4. overlay expansion --> sidebar (open and close)
+5. navigation throughout
+6. vertical scroll --> search and news tab
+7. pop up card --> "Add to watchlist" and "Add to Portfolio" --> Also redirects 
+
+Figma Link: https://www.figma.com/design/19a7EoQxm7tsW3nHTKA2Aa/prototyping?node-id=0-1&t=a8v6FoxohUePrBXB-1
+
